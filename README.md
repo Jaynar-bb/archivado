@@ -1,0 +1,3 @@
+# ARCHIVADO — JAYNAR
+Sube index.html, style.css, script.js y assets/ a la raíz de un repositorio público. Settings > Pages > Deploy from a branch > main > / (root) > Save. Abre el enlace que muestra GitHub.
+La cuenta regresiva supone medianoche del 19 de diciembre de 2026 en Guadalajara; modifica release en script.js si cambia. El botón dirige a HyperFollow antes y después del estreno. No realiza autenticación Spotify por sí mismo. Las redes se tomaron de la captura proporcionada. Se incluye únicamente el audio extraído del reel promocional (22 segundos). No subas el master ni material confidencial al repositorio público.
