@@ -24,6 +24,12 @@
 h1 {margin:20px 0 0}
 h1 svg {display:block;width:100%;height:auto;filter:drop-shadow(0 4px 14px #ff168834)}
 @media(max-width:700px){
-  main {padding-top:24px;grid-template-columns:minmax(0,1fr)}
+  main {padding-top:24px;grid-template-columns:minmax(0,1fr);row-gap:20px}
+  .info {display:grid;grid-template-columns:minmax(0,1fr)}
+  .info > .cta {order:-2}
+  .info > .hint {order:-1;margin:10px 0 24px}
+  .info > .tag {margin-bottom:0}
+  .info > .preview {margin:0}
+  .window {width:100%;max-width:max(240px,calc(100svh - 218px));justify-self:center}
   h1 {margin-top:15px}
 }
