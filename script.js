@@ -49,3 +49,20 @@ byId('back').onclick = () => seekTo(audio.currentTime - 5);
 byId('forward').onclick = () => seekTo(audio.currentTime + 5);
 seek.oninput = () => seekTo(Number(seek.value));
 sync();
+
+// Keep the link native. Offer its address if an in-app browser blocks navigation.
+const saveLink = byId('save-mobile');
+const releaseUrl = byId('release-url');
+releaseUrl.value = saveLink.href;
+releaseUrl.onclick = () => releaseUrl.select();
+let helpTimer;
+saveLink.onclick = () => {
+  clearTimeout(helpTimer);
+  helpTimer = setTimeout(() => {
+    if (!document.hidden) byId('save-help').hidden = false;
+  }, 1800);
+};
+window.addEventListener('pagehide', () => {
+  clearTimeout(helpTimer);
+  byId('save-help').hidden = true;
+});

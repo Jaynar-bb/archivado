@@ -59,7 +59,7 @@ h1 svg {display:block;width:100%;height:auto;filter:drop-shadow(0 4px 14px #ff16
     margin:auto;border-radius:9px;box-shadow:0 10px 24px #08082570,0 0 0 1px #ffffff50;
   }
   .display h1 {font:700 clamp(25px,7vw,31px)/1.1 Arial,sans-serif;letter-spacing:-.04em;margin:14px 0 8px}
-  .signature {display:block;width:98px;height:auto;margin:auto}
+  .signature {display:block;width:82px;height:auto;margin:auto}
   .display time {display:block;margin-top:12px;font:600 10px/1.3 monospace;letter-spacing:.095em;color:#e1e6ff}
   .display nav {justify-content:center;gap:10px;margin:8px 0 12px}
   .display nav a {
@@ -73,6 +73,10 @@ h1 svg {display:block;width:100%;height:auto;filter:drop-shadow(0 4px 14px #ff16
     color:#230d2a;text-decoration:none;font:bold clamp(14px,4vw,17px) Arial,sans-serif;
     border:1px solid #ffe0f6;border-radius:15px;box-shadow:inset 0 1px 2px white,0 3px #9f266f,0 6px 18px #ff41a445;
   }
+  #save-mobile {touch-action:manipulation;position:relative}
+  #save-mobile > *,.display::before,.display::after {pointer-events:none}
+  #save-help {margin-top:14px;font:13px/1.4 Arial,sans-serif;color:white}
+  #release-url {display:block;width:100%;margin-top:6px;padding:8px;border-radius:7px;border:1px solid #abbada;color:white;background:#141931;font-size:16px}
   #save-mobile svg:first-child {width:26px;height:26px}
   #save-mobile svg:last-child {width:16px}
   .deck {padding:14px 6px 0}
@@ -98,7 +102,7 @@ h1 svg {display:block;width:100%;height:auto;filter:drop-shadow(0 4px 14px #ff16
     .display {padding:12px}
     .sleeve {width:clamp(105px,20svh,132px)}
     .display h1 {margin:9px 0 5px;font-size:24px}
-    .signature {width:85px}
+    .signature {width:72px}
     .display time {margin-top:8px}
     .display nav {margin:5px 0 8px}
     .transport {margin:9px 0 4px}
