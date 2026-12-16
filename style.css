@@ -23,13 +23,63 @@
 .eyebrow time {display:block;color:#fff}
 h1 {margin:20px 0 0}
 h1 svg {display:block;width:100%;height:auto;filter:drop-shadow(0 4px 14px #ff168834)}
-@media(max-width:700px){
-  main {padding-top:24px;grid-template-columns:minmax(0,1fr);row-gap:20px}
-  .info {display:grid;grid-template-columns:minmax(0,1fr)}
-  .info > .cta {order:-2}
-  .info > .hint {order:-1;margin:10px 0 24px}
-  .info > .tag {margin-bottom:0}
-  .info > .preview {margin:0}
-  .window {width:100%;max-width:max(240px,calc(100svh - 218px));justify-self:center}
-  h1 {margin-top:15px}
+@media (max-width:700px) {
+  main {
+    width:min(88%,374px);
+    grid-template-columns:minmax(0,1fr);
+    padding:clamp(16px,3svh,32px) 0 12px;
+    row-gap:20px;
+  }
+  .window {
+    width:min(81%,300px);
+    max-width:clamp(194px,36svh,300px);
+    justify-self:center;
+    border-radius:7px;
+    box-shadow:5px 6px 0 #03091d99,0 0 44px #148bff40;
+  }
+  .bar {padding:6px 9px;font-size:10px}
+  .art {padding:3px;background:#cedeef}
+  .status,.hint,.tag,footer {display:none}
+  h1 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+  .info {display:grid;grid-template-columns:minmax(0,1fr);align-items:center}
+  .artist-row {display:contents}
+  .artist-row img {
+    order:1;
+    justify-self:center;
+    width:clamp(122px,39vw,160px);
+    margin-bottom:17px;
+  }
+  .cta {
+    order:2;
+    position:relative;
+    justify-content:center;
+    min-height:50px;
+    padding:12px 32px;
+    font-size:15px;
+    letter-spacing:.015em;
+    box-shadow:0 3px 0 #94135f,0 5px 20px #f528a326;
+  }
+  .cta span {display:none}
+  .cta::after {
+    content:"";position:absolute;right:18px;
+    width:10px;height:10px;
+    background:linear-gradient(135deg,transparent 43%,currentColor 44% 56%,transparent 57%);
+    box-shadow:inset -2px 2px currentColor;
+  }
+  .preview {order:3;margin:17px 0 0;padding:0;border:0;background:transparent}
+  .preview p {display:none}
+  .preview audio {height:44px;width:100%;min-width:0}
+  .eyebrow {
+    order:4;display:flex;align-items:center;justify-content:center;gap:9px;
+    padding:0;margin:22px 0 9px;border:0;
+    color:#c7ddff;font-size:10px;letter-spacing:.15em;
+  }
+  .eyebrow::before,.eyebrow::after {content:"";flex:1;height:1px;background:#bfccff40}
+  .eyebrow time {color:#ffaad6}
+  .timer {order:5;margin:0;padding:0 6%;background:none;border:0}
+  .timer p {display:none}
+  .digits b {font-size:24px;line-height:1.2}
+  .digits small {font-size:9px;letter-spacing:.12em;color:#d1cbea}
+  nav {order:6;justify-content:center;gap:24px;margin-top:10px}
+  nav a {display:flex;align-items:center;min-height:44px;font-size:11px;letter-spacing:.06em}
 }
